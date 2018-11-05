@@ -1,5 +1,3 @@
-# Analytics
-
 Using the raw event logs information imported to the postgres database, Oriana implements a few basic algorithms that can help in identifying suspicious behavior and outliers on a Windows environment.
 
 ## Frequency Analysis
